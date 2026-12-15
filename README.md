@@ -19,8 +19,8 @@ Doble clic en `index.html` (Chrome, Edge o Safari recientes). No necesita instal
 | 06 | `#herramientas` | **Sección 2.** Catálogo con filtro por fase; ficha con enlace a la herramienta y tutorial | Carriles tipo pistón |
 | 07 | `#bitacora` | **Sección 3.** Registro de entradas, imagen con detección C2PA, línea de tiempo, indicadores, ficha de atribución (copiar y descargar con la línea de tiempo) | — |
 | 08 | `#toolkit` | **Sección 4.** Componentes del toolkit, explicación de la escala AIAS y de Open Badges | — |
-| 09 | `#cronograma` | Cuatro fases en 12 meses + congresos 2027 | Tambor que entinta cada fase |
 | 10 | `#bibliografia` | Bibliografía en APA 7 | Nombres que se desplazan con fantasma rosa |
+| 11 | `#participa` | Perfiles de usuario, responsables y formulario (aún no envía) | Tambores al pie |
 
 ## Cambiar el nombre de la plataforma
 

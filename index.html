@@ -58,8 +58,8 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <a class="m-text-2" href="#bitacora">3 · Bitácora</a>
       <a class="m-text-2" href="#toolkit">4 · Toolkit</a>
       <a class="m-text-2" href="#proyecto">Proyecto</a>
-      <a class="m-text-2" href="#cronograma">Cronograma</a>
       <a class="m-text-2" href="#bibliografia">Bibliografía</a>
+      <a class="m-text-2" href="#participa">Participa</a>
     </nav>
   </div>
 </header>
@@ -619,52 +619,6 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   </div>
 </section>
 
-<!-- 09 · Cronograma: cinco etapas con un tambor que entinta cada una (escena workshops-index) -->
-<section id="cronograma" class="workshops" data-8b-section="cronograma" aria-labelledby="cronograma-title">
-  <div class="wrap grid workshops__grid">
-    <div class="workshops__head">
-      <h2 id="cronograma-title" class="m-text-2" data-8b-motion="register">Doce meses, cuatro fases.</h2>
-      <p class="m-text-5">Las cuatro secciones deben funcionar antes del mes 6, cuando arranca el piloto. El autodiagnóstico es lo más urgente: se aplica como pre-test el primer día.</p>
-      <figure class="m-photo workshops__photo" data-8b-motion="screen"><img src="https://images.unsplash.com/photo-1766932901295-d4185660341b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8d29ya3Nob3AlMjB0YWJsZSUyMGhhbmRzfGVufDF8MHx8fDE3OTEyOTU0Njd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=640&amp;q=60" alt="Personas trabajando lado a lado en mesas largas de taller" width="1600" height="1067" loading="lazy"></figure>
-    </div>
-    <div class="workshops__sheet">
-      <div class="workshops__lane" aria-hidden="true"><div class="workshops__carriage"><div class="workshops__trail m-trail"></div><span class="workshops__drum m-disc"></span></div></div>
-      <ol class="workshops__list" data-8b-items=":scope > li">
-        <li class="session">
-          <p class="session__date">Meses 1–2</p>
-          <h3 class="m-text-6">Diagnóstico curricular</h3>
-          <p class="session__text">Revisión sistemática de literatura, análisis comparativo de planes de estudio y entrevistas con al menos 12 docentes.</p>
-          <p class="session__meta m-text-4">Plataforma: borrador del mapa de competencias y prototipo de las cuatro secciones</p>
-        </li>
-        <li class="session">
-          <p class="session__date">Meses 3–5</p>
-          <h3 class="m-text-6">Diseño y validación del perfil</h3>
-          <p class="session__text">Mapa de competencias por trimestre, bitácoras, rúbricas CAT y guías de prompting, validados con un panel de 12 expertos.</p>
-          <p class="session__meta m-text-4">Plataforma: versión 1 de autodiagnóstico, catálogo, bitácora y toolkit</p>
-        </li>
-        <li class="session">
-          <p class="session__date">Meses 6–10</p>
-          <h3 class="m-text-6">Piloto y medición</h3>
-          <p class="session__text">Módulos IACH con 150 estudiantes en grupos control y experimental, pre y post-test, evaluación CAT a ciego y grupos focales.</p>
-          <p class="session__meta m-text-4">Plataforma: ruta personalizada, laboratorio, sala de crítica y base anonimizada</p>
-        </li>
-        <li class="session">
-          <p class="session__date">Meses 9–12</p>
-          <h3 class="m-text-6">Gobernanza y diseminación</h3>
-          <p class="session__text">Guía operativa IACH, toolkit docente-estudiante, dos artículos, propuesta de política educativa e informe final.</p>
-          <p class="session__meta m-text-4">Plataforma: toolkit abierto, ruta docente con insignias digitales (Open Badges) y mapa por UEA</p>
-        </li>
-        <li class="session">
-          <p class="session__date">2027</p>
-          <h3 class="m-text-6">Congresos</h3>
-          <p class="session__text">IFE Conference (Monterrey, enero), COMIA (mayo), DC-UP Palermo (julio, sujeto a movilidad) y MexIHC (noviembre). Fechas por confirmar.</p>
-          <p class="session__meta m-text-4">Mínimo dos ponencias comprometidas</p>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-
 <!-- 10 · Bibliografía en APA 7, con fantasma rosa al desplazarse (escena runs-lens) -->
 <section id="bibliografia" class="runs" data-8b-section="bibliografia" aria-labelledby="bibliografia-title">
   <div class="wrap">
@@ -698,6 +652,45 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   </div>
 </section>
 
+<!-- 11 · Participa: responsable, perfiles de usuario, formulario y cuatro tambores al pie (escena contact-landing) -->
+<section id="participa" class="contact" data-8b-section="participa" aria-labelledby="participa-title">
+  <div class="wrap grid contact__grid">
+    <div class="contact__copy">
+      <h2 id="participa-title" class="m-text-2" data-8b-motion="register">Cuatro maneras de entrar.</h2>
+      <ul class="contact__roles" data-8b-items=":scope > li">
+        <li><span class="m-text-6">Estudiante</span><span>Recorre las cuatro secciones y construye su perfil con evidencia.</span></li>
+        <li><span class="m-text-6">Docente</span><span>Asigna actividades, fija el nivel de IA permitido y revisa evidencias.</span></li>
+        <li><span class="m-text-6">Juez experto</span><span>Evalúa a ciego los productos finales con la técnica CAT.</span></li>
+        <li><span class="m-text-6">Investigador/a</span><span>Gestiona cohortes, consentimientos, instrumentos y datos anonimizados.</span></li>
+      </ul>
+      <dl class="contact__details" data-8b-items=":scope > div">
+        <div><dt class="m-text-4">Responsables</dt><dd>Dra. Vania Sarahi Ramírez Islas<br>Dr. Marco Vinicio Ferruzca Navarro</dd></div>
+        <div><dt class="m-text-4">Adscripción</dt><dd>Departamento de Investigación y Conocimiento para el Diseño, CyAD</dd></div>
+        <div><dt class="m-text-4">Sede</dt><dd>UAM Azcapotzalco<br>Ciudad de México</dd></div>
+        <div><dt class="m-text-4">Tus datos</dt><dd>Seudónimos, consentimiento por tipo de uso y servidor institucional.</dd></div>
+      </dl>
+    </div>
+    <form class="contact__form" action="#" aria-label="Quiero participar">
+      <p class="m-text-6">Quiero participar</p>
+      <div class="contact__field"><label class="m-text-4" for="contact-name">Nombre</label><input id="contact-name" class="m-field" name="name" autocomplete="name" required></div>
+      <div class="contact__field"><label class="m-text-4" for="contact-email">Correo</label><input id="contact-email" class="m-field" type="email" name="email" autocomplete="email" required></div>
+      <div class="contact__field"><label class="m-text-4" for="contact-role">Perfil</label>
+        <select id="contact-role" class="m-field" name="role">
+          <option>Estudiante</option><option>Docente</option><option>Juez experto</option><option>Investigador/a</option><option>Otra institución</option>
+        </select>
+      </div>
+      <div class="contact__field"><label class="m-text-4" for="contact-message">Cuéntanos</label><textarea id="contact-message" class="m-field" name="message" rows="4"></textarea></div>
+      <button class="m-btn contact__send" type="submit"><span class="m-btn__label">Enviar</span></button>
+      <p class="contact__status" role="status" data-sent hidden>Gracias. Este prototipo todavía no envía mensajes: tus datos no salieron de tu navegador.</p>
+    </form>
+    <div class="contact__lanes lanes" aria-hidden="true">
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer id="footer" class="footer" data-8b-section="footer">

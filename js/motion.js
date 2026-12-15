@@ -221,26 +221,10 @@ motionKit.scene('process-run', () => {
   });
 });
 
-/* ---- Escena: el tambor entinta cada fase ---- */
-motionKit.scene('workshops-index', () => {
-  const section = document.getElementById('cronograma');
-  const lane = section.querySelector('.workshops__lane');
-  const carriage = section.querySelector('.workshops__carriage');
-  if (!lane || !carriage || !section.querySelector('.session')) throw new Error('workshops-index: lane parts missing');
-  let geometry = null, last = 0;
-  const render = progress => {
-    last = progress;
-    if (!geometry) return;
-    const centre = geometry.size / 2 + geometry.travel * progress;
-    geometry.rows.forEach(({ row, at }) => row.toggleAttribute('data-waiting', centre < at));
-  };
-  motionKit.measure(() => {
-    const top = motionKit.box(lane).y;
-    const size = carriage.offsetHeight;
-    const travel = Math.max(0, lane.offsetHeight - size);
-    geometry = { size, travel, rows: [...section.querySelectorAll('.session')].map(row => { const box = motionKit.box(row); return { row, at: box.y - top + Math.min(44, box.h / 2) }; }) };
-    motionKit.set(section, { '--workshops-travel': `${travel}px` });
-    render(last);
-  });
-  motionKit.track(lane, 'top 62%', 'bottom 62%', render);
+/* ---- Escena: tambores al pie de Participa ---- */
+motionKit.scene('contact-landing', () => {
+  const box = document.querySelector('#participa .contact__lanes');
+  const lanes = box ? [...box.querySelectorAll('.lane')] : [];
+  if (!lanes.length || lanes.some(lane => !lane.querySelector('.drum'))) throw new Error('contact-landing: lanes missing');
+  motionKit.measure(() => lanes.forEach(lane => motionKit.set(lane, { '--contact-travel': `${Math.max(0, lane.offsetHeight - lane.querySelector('.drum').offsetHeight)}px` })));
 });
