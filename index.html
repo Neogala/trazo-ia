@@ -60,7 +60,6 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <a class="m-text-2" href="#proyecto">Proyecto</a>
       <a class="m-text-2" href="#cronograma">Cronograma</a>
       <a class="m-text-2" href="#bibliografia">Bibliografía</a>
-      <a class="m-text-2" href="#participa">Participa</a>
     </nav>
   </div>
 </header>
@@ -545,7 +544,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
         <button class="m-btn" type="submit"><span class="m-btn__label">Agregar a la bitácora</span></button>
         <button class="m-link" type="button" data-bit-reset>Cargar bitácora de ejemplo</button>
       </div>
-      <p class="contact__status" role="status" data-bit-status></p>
+      <p class="bit__status" role="status" data-bit-status></p>
     </form>
 
     <div class="bit__log">
@@ -699,45 +698,6 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   </div>
 </section>
 
-<!-- 11 · Participa: responsable, perfiles de usuario, formulario y cuatro tambores al pie (escena contact-landing) -->
-<section id="participa" class="contact" data-8b-section="participa" aria-labelledby="participa-title">
-  <div class="wrap grid contact__grid">
-    <div class="contact__copy">
-      <h2 id="participa-title" class="m-text-2" data-8b-motion="register">Cuatro maneras de entrar.</h2>
-      <ul class="contact__roles" data-8b-items=":scope > li">
-        <li><span class="m-text-6">Estudiante</span><span>Recorre las cuatro secciones y construye su perfil con evidencia.</span></li>
-        <li><span class="m-text-6">Docente</span><span>Asigna actividades, fija el nivel de IA permitido y revisa evidencias.</span></li>
-        <li><span class="m-text-6">Juez experto</span><span>Evalúa a ciego los productos finales con la técnica CAT.</span></li>
-        <li><span class="m-text-6">Investigador/a</span><span>Gestiona cohortes, consentimientos, instrumentos y datos anonimizados.</span></li>
-      </ul>
-      <dl class="contact__details" data-8b-items=":scope > div">
-        <div><dt class="m-text-4">Responsables</dt><dd>Dra. Vania Sarahi Ramírez Islas<br>Dr. Marco Vinicio Ferruzca Navarro</dd></div>
-        <div><dt class="m-text-4">Adscripción</dt><dd>Departamento de Investigación y Conocimiento para el Diseño, CyAD</dd></div>
-        <div><dt class="m-text-4">Sede</dt><dd>UAM Azcapotzalco<br>Ciudad de México</dd></div>
-        <div><dt class="m-text-4">Tus datos</dt><dd>Seudónimos, consentimiento por tipo de uso y servidor institucional.</dd></div>
-      </dl>
-    </div>
-    <form class="contact__form" action="#" aria-label="Quiero participar">
-      <p class="m-text-6">Quiero participar</p>
-      <div class="contact__field"><label class="m-text-4" for="contact-name">Nombre</label><input id="contact-name" class="m-field" name="name" autocomplete="name" required></div>
-      <div class="contact__field"><label class="m-text-4" for="contact-email">Correo</label><input id="contact-email" class="m-field" type="email" name="email" autocomplete="email" required></div>
-      <div class="contact__field"><label class="m-text-4" for="contact-role">Perfil</label>
-        <select id="contact-role" class="m-field" name="role">
-          <option>Estudiante</option><option>Docente</option><option>Juez experto</option><option>Investigador/a</option><option>Otra institución</option>
-        </select>
-      </div>
-      <div class="contact__field"><label class="m-text-4" for="contact-message">Cuéntanos</label><textarea id="contact-message" class="m-field" name="message" rows="4"></textarea></div>
-      <button class="m-btn contact__send" type="submit"><span class="m-btn__label">Enviar</span></button>
-      <p class="contact__status" role="status" data-sent hidden>Gracias. Este prototipo todavía no envía mensajes: tus datos no salieron de tu navegador.</p>
-    </form>
-    <div class="contact__lanes lanes" aria-hidden="true">
-      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
-      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
-      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
-      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer id="footer" class="footer" data-8b-section="footer">

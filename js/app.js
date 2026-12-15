@@ -1,7 +1,7 @@
 /*
   Trazo · lógica del prototipo v0.1
   Cuenta (registro e inicio de sesión), autodiagnóstico (sección 1), catálogo (sección 2),
-  bitácora (sección 3), toolkit y formulario de participación.
+  bitácora (sección 3) y toolkit.
   Prototipo sin servidor: cuentas, perfiles y bitácoras se guardan en localStorage.
 */
 (() => {
@@ -642,18 +642,4 @@ ${x.imagen ? `<img src="${x.imagen}" alt="Salida registrada en la entrada ${i + 
     list.replaceChildren(...D.aias.map(([n, nombre, texto]) => h('li', {}, h('span', { class: 'aias__n', text: n }), h('span', {}, h('b', { text: nombre }), ` · ${texto}`))));
   })();
 
-  /* =====================================================================
-     PARTICIPA · el formulario todavía no envía nada
-     ===================================================================== */
-  (() => {
-    const form = $('#participa .contact__form');
-    if (!form) return;
-    const status = $('[data-sent]', form);
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      form.reset();
-      status.hidden = false;
-    });
-  })();
 })();

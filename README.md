@@ -21,7 +21,6 @@ Doble clic en `index.html` (Chrome, Edge o Safari recientes). No necesita instal
 | 08 | `#toolkit` | **Sección 4.** Componentes del toolkit, explicación de la escala AIAS y de Open Badges | — |
 | 09 | `#cronograma` | Cuatro fases en 12 meses + congresos 2027 | Tambor que entinta cada fase |
 | 10 | `#bibliografia` | Bibliografía en APA 7 | Nombres que se desplazan con fantasma rosa |
-| 11 | `#participa` | Perfiles de usuario, responsables y formulario (aún no envía) | Tambores al pie |
 
 ## Cambiar el nombre de la plataforma
 

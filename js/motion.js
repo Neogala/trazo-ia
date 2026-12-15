@@ -244,11 +244,3 @@ motionKit.scene('workshops-index', () => {
   });
   motionKit.track(lane, 'top 62%', 'bottom 62%', render);
 });
-
-/* ---- Escena: tambores al pie de Participa ---- */
-motionKit.scene('contact-landing', () => {
-  const box = document.querySelector('#participa .contact__lanes');
-  const lanes = box ? [...box.querySelectorAll('.lane')] : [];
-  if (!lanes.length || lanes.some(lane => !lane.querySelector('.drum'))) throw new Error('contact-landing: lanes missing');
-  motionKit.measure(() => lanes.forEach(lane => motionKit.set(lane, { '--contact-travel': `${Math.max(0, lane.offsetHeight - lane.querySelector('.drum').offsetHeight)}px` })));
-});
