@@ -1,0 +1,769 @@
+<!doctype html>
+<!--
+  Trazo · prototipo v0.1 de la plataforma del perfil curricular IACH (CyAD, UAM Azcapotzalco)
+  Interacción y estilo basados en la plantilla "print studio" de 8B (MIT): https://github.com/8bsite/print-studio-website-template
+  Fotos: Licencia Unsplash (ver CREDITOS.md) · Fuentes: Google Fonts (OFL).
+  Sin bibliotecas ni paso de compilación: abre index.html en el navegador.
+-->
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trazo · Perfil curricular con IA Centrada en el Humano · CyAD UAM Azcapotzalco</title>
+<meta name="description" content="Plataforma del perfil curricular con orientación en Inteligencia Artificial Centrada en el Humano para las licenciaturas de la División CyAD, UAM Azcapotzalco: competencias, herramientas, bitácora de co-creación y toolkit.">
+<meta name="generator" content="8B Templates">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trazo · La IA propone, tú decides">
+<meta property="og:description" content="Competencias, herramientas, bitácora de co-creación y toolkit para diseñar con IA de forma ética y trazable.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%2311138d'%2F%3E%3Ccircle%20cx%3D'24'%20cy%3D'24'%20r%3D'10'%20fill%3D'%23ed008e'%2F%3E%3Ccircle%20cx%3D'40'%20cy%3D'40'%20r%3D'10'%20fill%3D'%23ed008e'%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/rethinksans/v7/AMOWz4SDuXOMCPfdoglY9JQEVFi3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/gabarito/v9/QGYtz_0dZAGKJJ4t3HtoW4U.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estudio.css">
+<script data-8b-part="motion-gate">
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
+</script>
+</head>
+<body class="m-text">
+
+<!-- Navegación: marca, secciones, botón al autodiagnóstico; menú a pantalla completa en teléfono -->
+<header id="nav" class="nav" data-8b-section="navigation">
+  <a class="nav__skip" href="#main">Saltar al contenido</a>
+  <div class="nav__shell">
+    <div class="nav__bar wrap">
+      <a class="nav__brand" href="#inicio" aria-label="Trazo, volver al inicio"><span class="nav__mark" aria-hidden="true"><span class="m-disc"></span><span class="m-disc"></span></span><span class="nav__word">trazo</span></a>
+      <nav class="nav__links" aria-label="Principal">
+        <a class="m-link" href="#competencias">Competencias</a>
+        <a class="m-link" href="#herramientas">Herramientas</a>
+        <a class="m-link" href="#bitacora">Bitácora</a>
+        <a class="m-link" href="#toolkit">Toolkit</a>
+        <a class="m-link" href="#proyecto">Proyecto</a>
+      </nav>
+      <button class="nav__account" type="button" data-account-open><span class="nav__avatar" aria-hidden="true" data-account-initial>+</span><span data-account-label>Ingresar</span></button>
+      <a class="m-btn nav__cta" href="#competencias"><span class="m-btn__label">Autodiagnóstico</span></a>
+      <button class="m-icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="m-icon-btn__dot" aria-hidden="true"></span><span class="m-icon-btn__name">Abrir menú</span></button>
+    </div>
+  </div>
+  <div id="menu" class="nav__menu" hidden>
+    <div class="nav__menu-top">
+      <span class="m-text-6">trazo</span>
+      <button class="m-icon-btn nav__close" type="button"><span class="m-icon-btn__dot" aria-hidden="true"></span><span class="m-icon-btn__name">Cerrar menú</span></button>
+    </div>
+    <nav class="nav__menu-links" aria-label="Menú">
+      <button class="m-text-2 nav__menu-account" type="button" data-account-open data-account-label>Ingresar</button>
+      <a class="m-text-2" href="#recorrido">Recorrido</a>
+      <a class="m-text-2" href="#competencias">1 · Competencias</a>
+      <a class="m-text-2" href="#herramientas">2 · Herramientas</a>
+      <a class="m-text-2" href="#bitacora">3 · Bitácora</a>
+      <a class="m-text-2" href="#toolkit">4 · Toolkit</a>
+      <a class="m-text-2" href="#proyecto">Proyecto</a>
+      <a class="m-text-2" href="#cronograma">Cronograma</a>
+      <a class="m-text-2" href="#bibliografia">Bibliografía</a>
+      <a class="m-text-2" href="#participa">Participa</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Cuenta: registro e inicio de sesión (prototipo: las cuentas viven en este navegador) -->
+<dialog class="ficha cuenta" aria-labelledby="cuenta-title" data-account>
+  <div class="ficha__in m-surface">
+    <div class="ficha__top">
+      <div>
+        <p class="m-text-4">Trazo · cuenta</p>
+        <h2 id="cuenta-title" class="m-text-2" data-account-title>Entra a tu cuenta.</h2>
+      </div>
+      <button class="m-icon-btn" type="button" data-account-close><span class="m-icon-btn__dot" aria-hidden="true"></span><span class="m-icon-btn__name">Cerrar</span></button>
+    </div>
+
+    <div class="cuenta__tabs" role="tablist" aria-label="Cuenta" data-account-tabs>
+      <button class="chip" type="button" role="tab" aria-selected="true" aria-pressed="true" aria-controls="cuenta-login" data-tab="login">Iniciar sesión</button>
+      <button class="chip" type="button" role="tab" aria-selected="false" aria-pressed="false" aria-controls="cuenta-registro" data-tab="registro">Crear cuenta</button>
+    </div>
+
+    <form id="cuenta-login" class="cuenta__form" role="tabpanel" data-panel="login" novalidate>
+      <div class="cuenta__field"><label class="m-text-4" for="login-correo">Correo institucional</label><input id="login-correo" class="m-field" type="email" name="correo" autocomplete="username" required></div>
+      <div class="cuenta__field"><label class="m-text-4" for="login-clave">Contraseña</label><input id="login-clave" class="m-field" type="password" name="clave" autocomplete="current-password" required></div>
+      <div class="cuenta__actions"><button class="m-btn" type="submit"><span class="m-btn__label">Entrar</span></button><button class="m-link" type="button" data-goto="registro">¿Primera vez? Crea tu cuenta</button></div>
+      <p class="cuenta__status" role="status" data-account-status></p>
+    </form>
+
+    <form id="cuenta-registro" class="cuenta__form" role="tabpanel" data-panel="registro" hidden novalidate>
+      <div class="cuenta__grid">
+        <div class="cuenta__field cuenta__field--wide"><label class="m-text-4" for="reg-nombre">Nombre completo</label><input id="reg-nombre" class="m-field" name="nombre" autocomplete="name" required></div>
+        <div class="cuenta__field cuenta__field--wide"><label class="m-text-4" for="reg-correo">Correo institucional</label><input id="reg-correo" class="m-field" type="email" name="correo" autocomplete="email" placeholder="usuario@azc.uam.mx" required></div>
+        <div class="cuenta__field"><label class="m-text-4" for="reg-rol">Perfil</label>
+          <select id="reg-rol" class="m-field" name="rol"><option>Estudiante</option><option>Docente</option><option>Juez experto</option><option>Investigador/a</option></select></div>
+        <div class="cuenta__field"><label class="m-text-4" for="reg-lic">Licenciatura</label>
+          <select id="reg-lic" class="m-field" name="licenciatura"><option>Diseño de la Comunicación Gráfica</option><option>Diseño Industrial</option><option>Arquitectura</option><option>Otra</option></select></div>
+        <div class="cuenta__field"><label class="m-text-4" for="reg-matricula">Matrícula o número económico</label><input id="reg-matricula" class="m-field" name="matricula" inputmode="numeric" autocomplete="off"></div>
+        <div class="cuenta__field"><label class="m-text-4" for="reg-clave">Contraseña (mín. 8)</label><input id="reg-clave" class="m-field" type="password" name="clave" autocomplete="new-password" minlength="8" required></div>
+      </div>
+      <label class="cuenta__check"><input type="checkbox" name="consentimiento" required><span>Acepto que mis respuestas y mi bitácora se usen, con un código anónimo en lugar de mi nombre, para la investigación del perfil curricular IACH.</span></label>
+      <div class="cuenta__actions"><button class="m-btn" type="submit"><span class="m-btn__label">Crear cuenta</span></button><button class="m-link" type="button" data-goto="login">Ya tengo cuenta</button></div>
+      <p class="cuenta__status" role="status" data-account-status></p>
+    </form>
+
+    <div class="cuenta__me" data-panel="me" hidden>
+      <dl class="ficha__lines" data-account-me></dl>
+      <div class="cuenta__actions">
+        <a class="m-btn" href="#competencias" data-account-close><span class="m-btn__label">Ir a mi autodiagnóstico</span></a>
+        <button class="m-link" type="button" data-account-logout>Cerrar sesión</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<!-- 01 · Apertura: titular en dos líneas, cuatro tambores; al bajar imprimen el panel rosa (escena press-pass) -->
+<section id="inicio" class="press" data-8b-section="opening" aria-labelledby="inicio-title">
+  <div class="press__s1 wrap grid">
+    <h1 id="inicio-title" class="press__title m-text-3">
+      <span class="press__line press__line--big" style="--len:14">La IA propone,</span>
+      <span class="press__line press__line--small" style="--len:11">tú decides.</span>
+    </h1>
+    <div class="press__copy">
+      <p class="m-text-4"><span class="tag">Prototipo · versión 0.1</span></p>
+      <p class="m-text-5">Trazo acompaña el perfil curricular con orientación en Inteligencia Artificial Centrada en el Humano de la División CyAD, UAM Azcapotzalco: saber dónde estás, elegir con qué trabajar, dejar rastro de cada decisión y consolidar el método.</p>
+      <div class="press__actions">
+        <a class="m-btn" href="#competencias"><span class="m-btn__label">Hacer autodiagnóstico</span></a>
+        <a class="m-link" href="#recorrido">Ver el recorrido</a>
+      </div>
+    </div>
+    <div class="press__art lanes" aria-hidden="true">
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__intro"><div class="drum__bob"><div class="drum__disc m-disc"></div></div></div></div></div>
+      <div class="lane lane--up"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__intro"><div class="drum__bob"><div class="drum__disc m-disc"></div></div></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__intro"><div class="drum__bob"><div class="drum__disc m-disc"></div></div></div></div></div>
+      <div class="lane lane--up"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__intro"><div class="drum__bob"><div class="drum__disc m-disc"></div></div></div></div></div>
+    </div>
+  </div>
+  <div class="press__s2 wrap grid">
+    <div class="press__panel">
+      <div class="press__bands" aria-hidden="true"><span class="press__band"></span><span class="press__band"></span><span class="press__band"></span><span class="press__band"></span></div>
+      <h2 class="press__statement m-text-2">La IA gana en tiempo y costo. Seleccionar, jerarquizar y justificar sigue siendo tuyo.</h2>
+      <p class="press__note">La investigación que origina este proyecto (Ramírez Islas, 2026) encontró que la IA supera al diseñador en eficiencia, pero falla en la dimensión evaluativa. Los mejores resultados aparecen cuando el juicio humano dirige a la IA bajo principios IACH.</p>
+    </div>
+    <div class="press__more">
+      <figure class="press__photo m-photo" data-8b-motion="screen"><img src="https://images.unsplash.com/photo-1778690142874-af0794fc5470?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8aW5rJTIwcm9sbGVyfGVufDF8MHx8fDE3OTEyOTU0NTF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=590&amp;q=60" alt="Una mano aplica tinta negra sobre papel blanco" width="1600" height="1067" loading="lazy"></figure>
+      <p>Formar ese juicio y medirlo es la apuesta del proyecto. La plataforma no detecta ni castiga el uso de IA: lo hace visible, lo etiqueta y deja la decisión final en la persona.</p>
+      <a class="m-link" href="#recorrido">Cómo funciona la plataforma</a>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · Recorrido: las cuatro secciones como estaciones en una vía horizontal junto a una hoja que se imprime (escena process-run) -->
+<section id="recorrido" class="process" data-8b-section="process" aria-labelledby="recorrido-title">
+  <div class="process__stage">
+    <div class="wrap process__head">
+      <h2 id="recorrido-title" class="m-text-2" data-8b-motion="register">Un recorrido, cuatro pasadas.</h2>
+      <p class="m-text-5">Las secciones siguen el orden en que se forma una competencia. Cada una alimenta a la siguiente y la evidencia regresa al perfil.</p>
+    </div>
+    <div class="wrap process__body">
+      <div class="process__sheet" aria-hidden="true">
+        <span class="sheet__under"></span>
+        <span class="sheet__under"></span>
+        <div class="sheet">
+          <div class="sheet__plate sheet__plate--blue"><span class="sheet__disc"></span><span class="sheet__bar"></span><span class="sheet__bar sheet__bar--thin"></span></div>
+          <div class="sheet__plate sheet__plate--pink"><span class="sheet__dot"></span><span class="sheet__dot"></span><span class="sheet__dot"></span><span class="sheet__dot"></span></div>
+        </div>
+      </div>
+      <div class="process__window">
+        <ol class="process__track" data-8b-items=":scope > li">
+          <li class="station">
+            <span class="station__no">1</span>
+            <h3 class="m-text-6">Competencias</h3>
+            <p class="station__ask">¿Qué sé hacer y qué me falta frente a la IA?</p>
+            <p>Autodiagnóstico que te ubica en el mapa IACH; el mismo instrumento sirve de pre y post-test.</p>
+            <p class="station__time m-text-4">OE1 diagnóstico · OE2 perfil · OE3 pre/post</p>
+          </li>
+          <li class="station">
+            <span class="station__no">2</span>
+            <h3 class="m-text-6">Herramientas de IA</h3>
+            <p class="station__ask">¿Qué herramienta uso, en qué fase y con qué riesgos?</p>
+            <p>Catálogo curado con fichas IACH y un laboratorio propio que obliga a pensar antes y después de generar.</p>
+            <p class="station__time m-text-4">OE2 contenidos · OE4 gobernanza</p>
+          </li>
+          <li class="station">
+            <span class="station__no">3</span>
+            <h3 class="m-text-6">Bitácora de co-creación</h3>
+            <p class="station__ask">¿Qué decidí yo y qué aportó la IA?</p>
+            <p>Cada uso de IA queda registrado con intención, decisión humana y justificación ligada al brief.</p>
+            <p class="station__time m-text-4">OE3 validación de proceso</p>
+          </li>
+          <li class="station">
+            <span class="station__no">4</span>
+            <h3 class="m-text-6">Toolkit IACH</h3>
+            <p class="station__ask">¿Cómo lo hago bien y cómo lo enseño?</p>
+            <p>Guías, plantillas, rúbricas y actividades abiertas para co-crear con IA de forma ética y trazable.</p>
+            <p class="station__time m-text-4">OE4 toolkit · OE5 transferencia</p>
+          </li>
+          <li class="station">
+            <span class="station__no">↺</span>
+            <h3 class="m-text-6">La evidencia vuelve</h3>
+            <p class="station__ask">¿Cómo cambió mi perfil durante el trimestre?</p>
+            <p>Las entradas de la bitácora suman evidencia al perfil de competencias y el post-test cierra el ciclo.</p>
+            <p class="station__time m-text-4">Indicadores de proceso + CAT</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · Dimensiones: dos placas (control humano y automatización) se sobreimprimen en una retícula 4×4 (escena inks-register) -->
+<section id="dimensiones" class="inks" data-8b-section="inks" aria-labelledby="dimensiones-title">
+  <div class="wrap grid inks__grid">
+    <div class="inks__copy">
+      <h2 id="dimensiones-title" class="m-text-2" data-8b-motion="register">Cuatro dimensiones. Un solo criterio.</h2>
+      <p class="m-text-5">El perfil IACH no pide elegir entre automatizar y controlar: busca la esquina donde hay mucha automatización y mucho control humano a la vez (Shneiderman, 2022).</p>
+      <dl class="inks__list" data-8b-items=":scope > div">
+        <div><span class="dim__no" aria-hidden="true">A</span><dt class="m-text-6">Agencia</dt><dd>Dirigir a la IA: seleccionar, jerarquizar y justificar sus salidas, y decidir cuándo no usarla.</dd></div>
+        <div><span class="dim__no" aria-hidden="true">T</span><dt class="m-text-6">Transparencia</dt><dd>Documentar el proceso y atribuir qué aportó cada modelo y qué aportaste tú.</dd></div>
+        <div><span class="dim__no" aria-hidden="true">E</span><dt class="m-text-6">Ética</dt><dd>Reconocer sesgos y homogeneización visual, respetar derechos y defender la identidad cultural local.</dd></div>
+        <div><span class="dim__no" aria-hidden="true">I</span><dt class="m-text-6">Iteración</dt><dd>Formular con criterio, refinar con lenguaje visual e integrar la IA con herramientas profesionales.</dd></div>
+      </dl>
+    </div>
+    <figure class="inks__chart">
+      <div class="inks__axis inks__axis--x m-text-4"><span>Nula</span><span>Baja</span><span>Media</span><span>Alta</span></div>
+      <div class="inks__axis inks__axis--y m-text-4"><span>Nulo</span><span>Bajo</span><span>Medio</span><span>Alto</span></div>
+      <div class="inks__stage" aria-hidden="true">
+        <div class="inks__plate inks__plate--blue"><span class="inks__tint"></span><span class="inks__tint inks__tint--30"></span><span class="inks__tint inks__tint--60"></span><span class="inks__tint inks__tint--100"></span><span class="inks__mark"></span></div>
+        <div class="inks__plate inks__plate--pink"><span class="inks__tint"></span><span class="inks__tint inks__tint--30"></span><span class="inks__tint inks__tint--60"></span><span class="inks__tint inks__tint--100"></span><span class="inks__mark"></span></div>
+        <span class="inks__target">IACH</span>
+      </div>
+      <figcaption class="inks__caption m-text-4">Automatización en azul, de izquierda a derecha · control humano en rosa, de arriba abajo · la esquina violeta es la meta del perfil</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 04 · Proyecto: problema, objetivos y pregunta de investigación (banda rosa) -->
+<section id="proyecto" class="studio" data-8b-section="studio" aria-labelledby="proyecto-title">
+  <div class="wrap grid studio__grid">
+    <div class="studio__copy">
+      <h2 id="proyecto-title" class="m-text-2" data-8b-motion="register">Formar el juicio, no solo la destreza.</h2>
+      <p class="m-text-5">Los planes de estudio de la CyAD se diseñaron para un ecosistema prealgorítmico. Este proyecto diseña, valida e implementa un perfil curricular IACH para que la IA amplifique a quien diseña en lugar de sustituir su juicio estético y su pensamiento crítico.</p>
+      <dl class="studio__kit" data-8b-items=":scope > div">
+        <div><dt class="m-text-6"><span>OE1</span> Diagnosticar</dt><dd>Mapeo comparativo de los planes de estudio de las tres licenciaturas frente a las competencias IACH.</dd></div>
+        <div><dt class="m-text-6"><span>OE2</span> Diseñar</dt><dd>Perfil curricular con mapa de competencias, contenidos por trimestre, estrategias y sistema de evaluación.</dd></div>
+        <div><dt class="m-text-6"><span>OE3</span> Validar</dt><dd>Piloto con un mínimo de 150 estudiantes y panel experto con la técnica de evaluación consensuada.</dd></div>
+        <div><dt class="m-text-6"><span>OE4</span> Gobernar</dt><dd>Guía operativa: protocolo de atribución, auditoría de sesgos, trazabilidad y toolkit docente.</dd></div>
+        <div><dt class="m-text-6"><span>OE5</span> Transferir</dt><dd>Dos artículos indexados, ponencias y una propuesta de política educativa.</dd></div>
+      </dl>
+    </div>
+    <div class="studio__side">
+      <div class="studio__ask">
+        <p class="m-text-4">Pregunta de investigación</p>
+        <blockquote>¿Cómo debe estructurarse un perfil curricular con orientación en IA para las licenciaturas en diseño de la CyAD, con la finalidad de incrementar las capacidades de sus estudiantes?</blockquote>
+      </div>
+      <ul class="studio__gaps" data-8b-items=":scope > li">
+        <li><span class="m-text-6">Vacío curricular</span><span>Ningún plan de la CyAD incorpora control humano, trazabilidad, transparencia, evaluación experta y gobernanza ética de la IA generativa.</span></li>
+        <li><span class="m-text-6">Vacío metodológico</span><span>Las propuestas existentes se validan con encuestas de satisfacción, no con métricas diferenciadas de proceso y producto.</span></li>
+        <li><span class="m-text-6">Vacío de política pública</span><span>México no cuenta con recomendaciones curriculares para la incorporación ética de la IA generativa en la formación de diseñadores.</span></li>
+      </ul>
+      <p class="m-text-4">Dra. Vania Sarahi Ramírez Islas / Dr. Marco Vinicio Ferruzca Navarro · Departamento de Investigación y Conocimiento para el Diseño · CyAD, UAM Azcapotzalco</p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · Sección 1 · Competencias: autodiagnóstico con perfil en radar y semáforo en vivo -->
+<section id="competencias" class="diag" data-8b-section="competencias" aria-labelledby="competencias-title">
+  <div class="wrap grid diag__grid">
+    <div class="diag__head">
+      <div class="sec-kicker"><span class="tag">Sección 1</span><span class="tag">Instrumento en borrador</span></div>
+      <div class="sec-head">
+        <h2 id="competencias-title" class="m-text-2" data-8b-motion="register">¿Dónde estás frente a la IA?</h2>
+        <p class="m-text-5">Responde con honestidad: no hay calificación. Al enviar tus respuestas se arma tu perfil IACH con una descripción y una ruta sugerida; guardado como pre-test, se compara con el post-test al final del trimestre.</p>
+      </div>
+    </div>
+
+    <form class="diag__form" aria-label="Autodiagnóstico IACH" novalidate>
+      <div class="diag__who">
+        <div class="diag__session" data-diag-session>
+          <p class="m-text-4">Respondes como</p>
+          <p class="diag__session-name" data-diag-who>Sin sesión</p>
+          <button class="m-link" type="button" data-account-open data-diag-login>Ingresa o crea tu cuenta para guardar tu perfil</button>
+        </div>
+        <fieldset class="diag__set">
+          <legend class="m-text-4">Momento</legend>
+          <label class="chip"><input type="radio" name="momento" value="pre" checked><span>Pre-test</span></label>
+          <label class="chip"><input type="radio" name="momento" value="post"><span>Post-test</span></label>
+        </fieldset>
+      </div>
+
+      <div class="diag__dims" data-diag-dims></div>
+
+      <div class="diag__case">
+        <p class="m-text-4">Caso de decisión</p>
+        <p class="m-text-6" id="diag-case-q">La IA te entrega tres propuestas para la identidad visual de una feria local. Ninguna es mala. ¿Qué haces?</p>
+        <fieldset class="diag__set" aria-labelledby="diag-case-q">
+          <label class="chip"><input type="radio" name="caso" value="a"><span>Elijo la más atractiva y la entrego tal cual.</span></label>
+          <label class="chip"><input type="radio" name="caso" value="b"><span>Elijo una, la modifico y justifico el cambio contra el brief.</span></label>
+          <label class="chip"><input type="radio" name="caso" value="c"><span>Descarto las tres y reformulo mi intención antes de volver a generar.</span></label>
+          <label class="chip"><input type="radio" name="caso" value="d"><span>Combino partes de las tres sin revisar de dónde vienen.</span></label>
+        </fieldset>
+        <div class="diag__field">
+          <label class="m-text-4" for="diag-why">¿Por qué? (opcional)</label>
+          <textarea id="diag-why" class="m-field" name="porque" rows="3"></textarea>
+        </div>
+      </div>
+
+      <div class="diag__send">
+        <button class="m-btn" type="submit"><span class="m-btn__label">Enviar respuestas</span></button>
+        <p class="diag__send-status" role="status" data-diag-send-status></p>
+      </div>
+    </form>
+
+    <aside class="diag__ticket m-surface" data-8b-motion="screen" aria-labelledby="diag-ticket-title" data-diag-ticket>
+      <div class="ticket__top">
+        <p id="diag-ticket-title" class="m-text-4">Perfil IACH</p>
+        <p class="m-text-4" data-diag-progress>0 de 12</p>
+      </div>
+      <svg class="radar" viewBox="-40 -24 320 288" role="img" aria-labelledby="radar-title" data-radar>
+        <title id="radar-title">Radar del perfil por dimensión</title>
+      </svg>
+      <div class="ticket__wait" data-diag-wait>
+        <p class="m-text-6">Tu perfil aparece aquí.</p>
+        <p>Responde los 12 enunciados y el caso de decisión, y pulsa <b>Enviar respuestas</b>.</p>
+      </div>
+      <div class="ticket__result" data-diag-result hidden>
+        <div class="ticket__desc">
+          <p class="m-text-4" data-diag-kind>Tu perfil</p>
+          <p class="ticket__arch" data-diag-arch></p>
+          <div class="ticket__desc-text" data-diag-desc></div>
+        </div>
+        <dl class="ticket__lines" data-diag-lines></dl>
+        <div class="ticket__legend m-text-4" aria-hidden="true">
+          <span><i class="sem sem--alta"></i>Fortaleza</span>
+          <span><i class="sem sem--media"></i>En desarrollo</span>
+          <span><i class="sem sem--baja"></i>Por atender</span>
+        </div>
+        <div class="ticket__route">
+          <p class="m-text-4">Ruta sugerida</p>
+          <ul data-diag-route></ul>
+        </div>
+        <div class="ticket__actions">
+          <button class="m-btn-2" type="button" data-diag-download><span class="m-btn-2__label">Descargar mi perfil</span></button>
+          <button class="m-btn-2 ticket__save" type="button" data-account-open data-diag-save hidden><span class="m-btn-2__label">Ingresar y guardar</span></button>
+        </div>
+        <p class="ticket__status" role="status" data-diag-status></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- 06 · Sección 2 · Herramientas: ocho fichas en cuatro carriles escalonados (escena editions-pistons) y laboratorio -->
+<section id="herramientas" class="editions" data-8b-section="herramientas" aria-labelledby="herramientas-title">
+  <div class="wrap">
+    <div class="sec-kicker"><span class="tag">Sección 2</span></div>
+    <div class="grid editions__head">
+      <h2 id="herramientas-title" class="m-text-2" data-8b-motion="register">Con qué trabajar, y a qué costo.</h2>
+      <p class="m-text-5">Cada ficha dice en qué fase entra la herramienta, cuánto control conservas, qué nivel de IA admite y qué riesgos trae.</p>
+    </div>
+    <div class="tools__filters" role="group" aria-label="Filtrar por fase del proceso">
+      <span class="m-text-4">Fase</span>
+      <button class="chip" type="button" aria-pressed="true" data-fase="todas">Todas</button>
+      <button class="chip" type="button" aria-pressed="false" data-fase="investigacion">Investigación</button>
+      <button class="chip" type="button" aria-pressed="false" data-fase="ideacion">Ideación</button>
+      <button class="chip" type="button" aria-pressed="false" data-fase="generacion">Generación visual</button>
+      <button class="chip" type="button" aria-pressed="false" data-fase="prototipado">Prototipado</button>
+      <button class="chip" type="button" aria-pressed="false" data-fase="presentacion">Presentación</button>
+    </div>
+    <p class="tools__draft m-text-4">Ejemplos iniciales: vigencia, costo, licencia y valoraciones por verificar con el panel de expertos</p>
+  </div>
+  <div class="wrap editions__rack">
+    <div class="editions__lane editions__lane--low" data-8b-items=":scope > .tool">
+      <div class="editions__trail m-trail" aria-hidden="true"></div>
+      <article class="tool" data-tool="educaia" data-fase="investigacion">
+        <div class="tool__cover" data-cover="1" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Ed</span><span class="tool__ctl tag">Control alto</span></div>
+        <h3 class="m-text-6">EDUCAIA</h3>
+        <p class="tool__meta m-text-4">Investigación y síntesis · UAM-A</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 2</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+      <article class="tool" data-tool="firefly" data-fase="ideacion generacion">
+        <div class="tool__cover" data-cover="2" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Ff</span><span class="tool__ctl tag">Control medio</span></div>
+        <h3 class="m-text-6">Adobe Firefly</h3>
+        <p class="tool__meta m-text-4">Ideación y generación de imagen</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 3</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+    </div>
+    <div class="editions__lane editions__lane--high" data-8b-items=":scope > .tool">
+      <article class="tool" data-tool="midjourney" data-fase="ideacion generacion">
+        <div class="tool__cover" data-cover="3" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Mj</span><span class="tool__ctl tag">Control bajo</span></div>
+        <h3 class="m-text-6">Midjourney</h3>
+        <p class="tool__meta m-text-4">Ideación y generación de imagen</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 3</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+      <article class="tool" data-tool="krea" data-fase="ideacion generacion">
+        <div class="tool__cover" data-cover="4" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Kr</span><span class="tool__ctl tag">Control medio</span></div>
+        <h3 class="m-text-6">Krea</h3>
+        <p class="tool__meta m-text-4">Generación visual en tiempo real</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 3</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+      <div class="editions__trail m-trail" aria-hidden="true"></div>
+    </div>
+    <div class="editions__lane editions__lane--low" data-8b-items=":scope > .tool">
+      <div class="editions__trail m-trail" aria-hidden="true"></div>
+      <article class="tool" data-tool="figma" data-fase="prototipado">
+        <div class="tool__cover" data-cover="3" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Fg</span><span class="tool__ctl tag">Control alto</span></div>
+        <h3 class="m-text-6">Figma (funciones de IA)</h3>
+        <p class="tool__meta m-text-4">Interfaz y prototipado</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 3</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+      <article class="tool" data-tool="vizcom" data-fase="generacion prototipado">
+        <div class="tool__cover" data-cover="1" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Vz</span><span class="tool__ctl tag">Control alto</span></div>
+        <h3 class="m-text-6">Vizcom</h3>
+        <p class="tool__meta m-text-4">Boceto a render · Diseño Industrial</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 3</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+    </div>
+    <div class="editions__lane editions__lane--high" data-8b-items=":scope > .tool">
+      <article class="tool" data-tool="veras" data-fase="generacion presentacion">
+        <div class="tool__cover" data-cover="2" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Ve</span><span class="tool__ctl tag">Control medio</span></div>
+        <h3 class="m-text-6">Veras</h3>
+        <p class="tool__meta m-text-4">Render · Arquitectura</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 3</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+      <article class="tool" data-tool="runway" data-fase="presentacion">
+        <div class="tool__cover" data-cover="4" aria-hidden="true"><span class="tool__ink"></span><span class="tool__ini">Rw</span><span class="tool__ctl tag">Control medio</span></div>
+        <h3 class="m-text-6">Runway</h3>
+        <p class="tool__meta m-text-4">Imagen en movimiento y presentación</p>
+        <p class="tool__buy"><span class="tool__aias">AIAS 4</span><button class="m-link tool__open" type="button">Ver ficha</button></p>
+      </article>
+      <div class="editions__trail m-trail" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <div class="wrap lab">
+    <div class="lab__copy">
+      <div class="sec-kicker"><span class="tag">Laboratorio IACH · próximamente</span></div>
+      <h3 class="m-text-2">Fricción deliberada.</h3>
+      <p class="m-text-5">Herramientas propias que piden una intención antes de generar y una decisión después. Todo lo que pasa en ellas llega solo a la bitácora.</p>
+    </div>
+    <ol class="lab__list" data-8b-items=":scope > li">
+      <li><span class="diag__no-s">1</span><h4 class="m-text-6">Generador con intención previa</h4><p>Escribes qué buscas y con qué criterio vas a juzgar; ves alternativas, eliges, modificas o descartas y justificas.</p></li>
+      <li><span class="diag__no-s">2</span><h4 class="m-text-6">Asistente de crítica</h4><p>No diseña: cuestiona tu propuesta frente al brief, como lo haría un jurado, para preparar la sala de crítica.</p></li>
+      <li><span class="diag__no-s">3</span><h4 class="m-text-6">Comparador humano, IA y colaboración</h4><p>Pone lado a lado tu solución, la de la IA y la conjunta: la metodología de Ramírez Islas (2026) como ejercicio de aula.</p></li>
+      <li><span class="diag__no-s">4</span><h4 class="m-text-6">Auditor de sesgos</h4><p>Lanza variaciones de un mismo prompt para que el grupo observe estereotipos y homogeneización visual.</p></li>
+    </ol>
+  </div>
+
+  <dialog class="ficha" aria-labelledby="ficha-title" data-ficha>
+    <div class="ficha__in m-surface">
+      <div class="ficha__top">
+        <div>
+          <p class="m-text-4" data-ficha-cat>Categoría</p>
+          <h3 id="ficha-title" class="m-text-2" data-ficha-name>Herramienta</h3>
+        </div>
+        <button class="m-icon-btn" type="button" data-ficha-close><span class="m-icon-btn__dot" aria-hidden="true"></span><span class="m-icon-btn__name">Cerrar ficha</span></button>
+      </div>
+      <dl class="ficha__lines" data-ficha-lines></dl>
+      <div class="ficha__actions">
+        <a class="m-btn-2" href="#" target="_blank" rel="noopener" data-ficha-site><span class="m-btn-2__label">Ir a la herramienta ↗</span></a>
+        <a class="m-btn" href="#" target="_blank" rel="noopener" data-ficha-tutorial><span class="m-btn__label">Ver tutorial ↗</span></a>
+        <span class="ficha__nosite m-text-4" data-ficha-nosite hidden>Enlace por confirmar</span>
+      </div>
+    </div>
+  </dialog>
+</section>
+
+<!-- 07 · Sección 3 · Bitácora de co-creación: registro, línea de tiempo, indicadores y ficha de atribución -->
+<section id="bitacora" class="bit" data-8b-section="bitacora" aria-labelledby="bitacora-title">
+  <div class="wrap grid bit__grid">
+    <div class="bit__head">
+      <div class="sec-kicker"><span class="tag">Sección 3</span></div>
+      <div class="sec-head">
+        <h2 id="bitacora-title" class="m-text-2" data-8b-motion="register">Cada decisión deja rastro.</h2>
+        <p class="m-text-5">Registra cada uso de IA en menos de un minuto: qué buscabas, qué hizo la herramienta y qué decidiste tú. La bitácora arma la línea de tiempo y la ficha de atribución.</p>
+      </div>
+    </div>
+
+    <div class="bit__stats" aria-live="polite">
+      <div class="bit__stat"><span class="bit__num" data-stat="total">0</span><span class="m-text-4">Entradas</span></div>
+      <div class="bit__stat"><span class="bit__num" data-stat="aceptadas">0%</span><span class="m-text-4">Aceptadas sin cambios</span></div>
+      <div class="bit__stat"><span class="bit__num" data-stat="intervenidas">0%</span><span class="m-text-4">Modificadas o descartadas</span></div>
+      <div class="bit__stat"><span class="bit__num" data-stat="justificadas">0%</span><span class="m-text-4">Con justificación</span></div>
+    </div>
+
+    <form class="bit__form" aria-label="Nueva entrada de bitácora" novalidate>
+      <p class="m-text-6">Nueva entrada</p>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-proyecto">Proyecto</label>
+        <input id="bit-proyecto" class="m-field" name="proyecto" autocomplete="off">
+      </div>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-uea">UEA</label>
+        <select id="bit-uea" class="m-field" name="uea">
+          <option>Fundamentos Teóricos del Diseño I</option>
+          <option>Fundamentos Teóricos del Diseño II</option>
+          <option>Sistemas Integrales I</option>
+          <option selected>Sistemas Integrales II</option>
+          <option>Sistemas Integrales III</option>
+        </select>
+      </div>
+      <fieldset class="bit__set">
+        <legend class="m-text-4">Fase <span class="bit__req">*</span></legend>
+        <label class="chip"><input type="radio" name="fase" value="Investigación" required><span>Investigación</span></label>
+        <label class="chip"><input type="radio" name="fase" value="Ideación" checked><span>Ideación</span></label>
+        <label class="chip"><input type="radio" name="fase" value="Generación visual"><span>Generación visual</span></label>
+        <label class="chip"><input type="radio" name="fase" value="Prototipado"><span>Prototipado</span></label>
+        <label class="chip"><input type="radio" name="fase" value="Presentación"><span>Presentación</span></label>
+        <label class="chip"><input type="radio" name="fase" value="Crítica"><span>Crítica</span></label>
+      </fieldset>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-tool">Herramienta del catálogo <span class="bit__req">*</span></label>
+        <select id="bit-tool" class="m-field" name="herramienta" required data-tool-select></select>
+      </div>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-intent">Intención previa</label>
+        <textarea id="bit-intent" class="m-field" name="intencion" rows="2" placeholder="Qué buscas y con qué criterio vas a juzgar"></textarea>
+      </div>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-prompt">Prompt o instrucción</label>
+        <textarea id="bit-prompt" class="m-field" name="prompt" rows="2"></textarea>
+      </div>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-file">Salida (imagen)</label>
+        <input id="bit-file" class="m-field" type="file" name="salida" accept="image/*">
+        <small class="bit__c2pa" data-c2pa>Si el archivo trae Content Credentials (C2PA), la bitácora lo detecta.</small>
+      </div>
+      <fieldset class="bit__set">
+        <legend class="m-text-4">Decisión humana <span class="bit__req">*</span></legend>
+        <label class="chip"><input type="radio" name="decision" value="aceptar" required><span>Aceptar</span></label>
+        <label class="chip"><input type="radio" name="decision" value="modificar"><span>Modificar</span></label>
+        <label class="chip"><input type="radio" name="decision" value="descartar"><span>Descartar</span></label>
+      </fieldset>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-why">Justificación ligada a un objetivo <span class="bit__req">*</span></label>
+        <textarea id="bit-why" class="m-field" name="justificacion" rows="3" required placeholder="Por qué, en relación con el brief o el objetivo del curso"></textarea>
+      </div>
+      <div class="bit__field">
+        <label class="m-text-4" for="bit-comp">Dimensión y competencia ejercitada</label>
+        <select id="bit-comp" class="m-field" name="competencia" data-comp-select></select>
+      </div>
+      <div class="bit__form-actions">
+        <button class="m-btn" type="submit"><span class="m-btn__label">Agregar a la bitácora</span></button>
+        <button class="m-link" type="button" data-bit-reset>Cargar bitácora de ejemplo</button>
+      </div>
+      <p class="contact__status" role="status" data-bit-status></p>
+    </form>
+
+    <div class="bit__log">
+      <div class="bit__log-head">
+        <p class="m-text-6">Línea de tiempo</p>
+        <p class="m-text-4" data-bit-project></p>
+      </div>
+      <ol class="bit__entries" data-bit-entries></ol>
+      <div class="bit__attr m-surface">
+        <p class="m-text-4">Ficha de atribución automática</p>
+        <p class="bit__attr-text" data-bit-attr></p>
+        <div class="bit__attr-actions">
+          <button class="m-btn-2" type="button" data-bit-copy><span class="m-btn-2__label">Copiar ficha</span></button>
+          <button class="m-btn" type="button" data-bit-download><span class="m-btn__label">Descargar bitácora completa</span></button>
+          <span class="m-text-4" role="status" data-bit-copied></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 · Sección 4 · Toolkit: componentes en acordeón (banda rosa) -->
+<section id="toolkit" class="faq" data-8b-section="toolkit" aria-labelledby="toolkit-title">
+  <div class="wrap grid faq__grid">
+    <div class="faq__intro">
+      <div class="sec-kicker"><span class="tag">Sección 4</span></div>
+      <h2 id="toolkit-title" class="m-text-2" data-8b-motion="register">Métodos, no software.</h2>
+      <p class="m-text-5">Guías, plantillas y actividades para co-crear con IA de forma ética y trazable. Abierto, descargable y pensado para que otras instituciones lo repliquen.</p>
+    </div>
+    <div class="faq__list" data-8b-items=":scope > details">
+      <details class="faq__item" id="tk-prompting">
+        <summary><span class="m-text-6">Guías de prompting crítico</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Cómo formular intención, restricciones y criterios de juicio antes de generar, para que la herramienta trabaje para tu idea y no al revés.</p><p class="faq__for m-text-4">Para estudiantes</p></div>
+      </details>
+      <details class="faq__item" id="tk-sesgos">
+        <summary><span class="m-text-6">Checklist de sesgos y homogeneización visual</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Preguntas de la dimensión Ética con ejemplos del contexto mexicano: quién aparece, quién falta, qué estética se repite y de dónde viene.</p><p class="faq__for m-text-4">Para estudiantes y docentes</p></div>
+      </details>
+      <details class="faq__item" id="tk-atribucion">
+        <summary><span class="m-text-6">Protocolo de atribución e integridad académica</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Cómo declarar el uso de IA, el formato del pie de página y qué hacer con los casos dudosos. La bitácora genera la ficha automáticamente.</p><p class="faq__for m-text-4">Para estudiantes y docentes</p></div>
+      </details>
+      <details class="faq__item" id="tk-plantillas">
+        <summary><span class="m-text-6">Plantillas descargables</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Bitácora en papel o documento, ficha de atribución y declaración de uso ético, para quien no use la plataforma.</p><p class="faq__for m-text-4">Para quien trabaje fuera de la plataforma</p></div>
+      </details>
+      <details class="faq__item" id="tk-actividades">
+        <summary><span class="m-text-6">Repositorio de actividades</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Fichas por UEA con objetivo, dimensión IACH, nivel AIAS permitido, herramientas sugeridas y rúbrica. Cada actividad crea su plantilla de entrada en la bitácora.</p><p class="faq__for m-text-4">Para docentes</p></div>
+      </details>
+      <details class="faq__item" id="tk-aias">
+        <summary><span class="m-text-6">¿Qué es la escala AIAS?</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer">
+          <p>La <b>AI Assessment Scale</b> (escala de evaluación con IA) es un acuerdo entre docente y estudiantes sobre cuánta IA se permite en cada actividad. Tiene cinco niveles; cada actividad del repositorio y cada herramienta del catálogo indica el suyo, y la bitácora permite ver si el uso real coincidió.</p>
+          <ol class="aias__list" data-aias-list></ol>
+          <p class="faq__for m-text-4">Fuente: Perkins, Roe y Furze (2024)</p>
+        </div>
+      </details>
+      <details class="faq__item" id="tk-cat">
+        <summary><span class="m-text-6">Rúbricas CAT y guía para jueces</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Escalas, instrucciones para evaluar a ciego y ejemplos de calibración para la técnica de evaluación consensuada.</p><p class="faq__for m-text-4">Para docentes y jurado</p></div>
+      </details>
+      <details class="faq__item" id="tk-docente">
+        <summary><span class="m-text-6">Ruta docente con microcredenciales</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Módulos para al menos 20 docentes, con insignias digitales en el estándar Open Badges alineadas al marco de competencias en IA de UNESCO para docentes.</p><p><b>Open Badges</b> es un estándar abierto para insignias digitales verificables: cada insignia guarda quién la emitió, qué competencia acredita y con qué evidencia, y se puede compartir en un portafolio o en LinkedIn sin perder esa información.</p><p class="faq__for m-text-4">Para docentes</p></div>
+      </details>
+      <details class="faq__item" id="tk-gobernanza">
+        <summary><span class="m-text-6">Guía de gobernanza para coordinaciones</span><span class="m-icon-btn" aria-hidden="true"><span class="m-icon-btn__dot"></span></span></summary>
+        <div class="faq__answer"><p>Recomendaciones de política curricular y criterios de trazabilidad para la División.</p><p class="faq__for m-text-4">Para coordinaciones y órganos colegiados</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 09 · Cronograma: cinco etapas con un tambor que entinta cada una (escena workshops-index) -->
+<section id="cronograma" class="workshops" data-8b-section="cronograma" aria-labelledby="cronograma-title">
+  <div class="wrap grid workshops__grid">
+    <div class="workshops__head">
+      <h2 id="cronograma-title" class="m-text-2" data-8b-motion="register">Doce meses, cuatro fases.</h2>
+      <p class="m-text-5">Las cuatro secciones deben funcionar antes del mes 6, cuando arranca el piloto. El autodiagnóstico es lo más urgente: se aplica como pre-test el primer día.</p>
+      <figure class="m-photo workshops__photo" data-8b-motion="screen"><img src="https://images.unsplash.com/photo-1766932901295-d4185660341b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8d29ya3Nob3AlMjB0YWJsZSUyMGhhbmRzfGVufDF8MHx8fDE3OTEyOTU0Njd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=640&amp;q=60" alt="Personas trabajando lado a lado en mesas largas de taller" width="1600" height="1067" loading="lazy"></figure>
+    </div>
+    <div class="workshops__sheet">
+      <div class="workshops__lane" aria-hidden="true"><div class="workshops__carriage"><div class="workshops__trail m-trail"></div><span class="workshops__drum m-disc"></span></div></div>
+      <ol class="workshops__list" data-8b-items=":scope > li">
+        <li class="session">
+          <p class="session__date">Meses 1–2</p>
+          <h3 class="m-text-6">Diagnóstico curricular</h3>
+          <p class="session__text">Revisión sistemática de literatura, análisis comparativo de planes de estudio y entrevistas con al menos 12 docentes.</p>
+          <p class="session__meta m-text-4">Plataforma: borrador del mapa de competencias y prototipo de las cuatro secciones</p>
+        </li>
+        <li class="session">
+          <p class="session__date">Meses 3–5</p>
+          <h3 class="m-text-6">Diseño y validación del perfil</h3>
+          <p class="session__text">Mapa de competencias por trimestre, bitácoras, rúbricas CAT y guías de prompting, validados con un panel de 12 expertos.</p>
+          <p class="session__meta m-text-4">Plataforma: versión 1 de autodiagnóstico, catálogo, bitácora y toolkit</p>
+        </li>
+        <li class="session">
+          <p class="session__date">Meses 6–10</p>
+          <h3 class="m-text-6">Piloto y medición</h3>
+          <p class="session__text">Módulos IACH con 150 estudiantes en grupos control y experimental, pre y post-test, evaluación CAT a ciego y grupos focales.</p>
+          <p class="session__meta m-text-4">Plataforma: ruta personalizada, laboratorio, sala de crítica y base anonimizada</p>
+        </li>
+        <li class="session">
+          <p class="session__date">Meses 9–12</p>
+          <h3 class="m-text-6">Gobernanza y diseminación</h3>
+          <p class="session__text">Guía operativa IACH, toolkit docente-estudiante, dos artículos, propuesta de política educativa e informe final.</p>
+          <p class="session__meta m-text-4">Plataforma: toolkit abierto, ruta docente con insignias digitales (Open Badges) y mapa por UEA</p>
+        </li>
+        <li class="session">
+          <p class="session__date">2027</p>
+          <h3 class="m-text-6">Congresos</h3>
+          <p class="session__text">IFE Conference (Monterrey, enero), COMIA (mayo), DC-UP Palermo (julio, sujeto a movilidad) y MexIHC (noviembre). Fechas por confirmar.</p>
+          <p class="session__meta m-text-4">Mínimo dos ponencias comprometidas</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · Bibliografía en APA 7, con fantasma rosa al desplazarse (escena runs-lens) -->
+<section id="bibliografia" class="runs" data-8b-section="bibliografia" aria-labelledby="bibliografia-title">
+  <div class="wrap">
+    <div class="runs__head grid">
+      <h2 id="bibliografia-title" class="m-text-2" data-8b-motion="register">Bibliografía.</h2>
+      <p class="m-text-5">Obras que sustentan el perfil curricular y la plataforma, en formato APA 7.ª edición.</p>
+    </div>
+    <ol class="runs__log" data-8b-items=":scope > li">
+      <li class="run"><p class="run__client m-text-6">Amabile (1996)</p><p class="run__job">Amabile, T. M. (1996). <i>Creativity in context: Update to the social psychology of creativity</i>. Westview Press.</p></li>
+      <li class="run"><p class="run__client m-text-6">Amershi et al. (2019)</p><p class="run__job">Amershi, S., Weld, D., Vorvoreanu, M., Fourney, A., Nushi, B., Collisson, P., Suh, J., Iqbal, S., Bennett, P. N., Inkpen, K., Teevan, J., Kikin-Gil, R., &amp; Horvitz, E. (2019). Guidelines for human-AI interaction. En <i>Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems</i> (pp. 1–13). ACM. <a class="run__url" href="https://doi.org/10.1145/3290605.3300233" target="_blank" rel="noopener">https://doi.org/10.1145/3290605.3300233</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Boden (2004)</p><p class="run__job">Boden, M. A. (2004). <i>The creative mind: Myths and mechanisms</i> (2.ª ed.). Routledge.</p></li>
+      <li class="run"><p class="run__client m-text-6">Braun y Clarke (2006)</p><p class="run__job">Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology, 3</i>(2), 77–101. <a class="run__url" href="https://doi.org/10.1191/1478088706qp063oa" target="_blank" rel="noopener">https://doi.org/10.1191/1478088706qp063oa</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Creswell y Plano Clark (2017)</p><p class="run__job">Creswell, J. W., &amp; Plano Clark, V. L. (2017). <i>Designing and conducting mixed methods research</i> (3.ª ed.). SAGE.</p></li>
+      <li class="run"><p class="run__client m-text-6">De la Torre (2003)</p><p class="run__job">De la Torre, S. (2003). <i>Dialogando con la creatividad: De la identificación a la creatividad paradójica</i>. Octaedro.</p></li>
+      <li class="run"><p class="run__client m-text-6">Escaño (2024)</p><p class="run__job">Escaño, C. (2024). Inteligencia artificial generativa para la educación de las artes: Diálogo y análisis crítico sobre el concepto de experiencia creativa. <i>Revista Gearte, 11</i>. <a class="run__url" href="https://doi.org/10.22456/2357-9854.144345" target="_blank" rel="noopener">https://doi.org/10.22456/2357-9854.144345</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Farias y Silva (2024)</p><p class="run__job">Farias, B. S. S., &amp; Silva, I. M. J. (2024). Análise da IAG aplicado ao design: Fases de desenvolvimento, ensino e questões éticas. <i>DATJournal, 9</i>(2). <a class="run__url" href="https://doi.org/10.29147/datjournal.v9i2.809" target="_blank" rel="noopener">https://doi.org/10.29147/datjournal.v9i2.809</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Google PAIR (2021)</p><p class="run__job">Google PAIR. (2021). <i>People + AI guidebook</i>. <a class="run__url" href="https://pair.withgoogle.com/guidebook/" target="_blank" rel="noopener">https://pair.withgoogle.com/guidebook/</a></p></li>
+      <li class="run"><p class="run__client m-text-6">metaLAB (at) Harvard (s. f.)</p><p class="run__job">metaLAB (at) Harvard. (s. f.). <i>AI Pedagogy Project</i>. Recuperado el 13 de diciembre de 2026. <a class="run__url" href="https://metalab.harvard.edu/p/ai-pedagogy-project" target="_blank" rel="noopener">https://metalab.harvard.edu/p/ai-pedagogy-project</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Norman (2013)</p><p class="run__job">Norman, D. A. (2013). <i>The design of everyday things</i> (Ed. rev. y ampl.). Basic Books.</p></li>
+      <li class="run"><p class="run__client m-text-6">Perkins et al. (2024)</p><p class="run__job">Perkins, M., Roe, J., &amp; Furze, L. (2024). <i>The AI Assessment Scale revisited: A framework for educational assessment</i> [Preimpresión]. arXiv. <a class="run__url" href="https://arxiv.org/abs/2412.09029" target="_blank" rel="noopener">https://arxiv.org/abs/2412.09029</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Ramírez Islas (2026)</p><p class="run__job">Ramírez Islas, V. S. (2026). <i>Metodología de análisis basada en Inteligencia Artificial Centrada en el Humano (HCAI) para medir el impacto de la IA en las habilidades creativas y la empleabilidad</i> [Tesis doctoral]. Universidad Autónoma Metropolitana, Unidad Azcapotzalco.</p></li>
+      <li class="run"><p class="run__client m-text-6">Runco (2014)</p><p class="run__job">Runco, M. A. (2014). <i>Creativity: Theories and themes: Research, development, and practice</i> (2.ª ed.). Elsevier Academic Press.</p></li>
+      <li class="run"><p class="run__client m-text-6">Schön (1983)</p><p class="run__job">Schön, D. A. (1983). <i>The reflective practitioner: How professionals think in action</i>. Basic Books.</p></li>
+      <li class="run"><p class="run__client m-text-6">Shneiderman (2022)</p><p class="run__job">Shneiderman, B. (2022). <i>Human-centered AI</i>. Oxford University Press.</p></li>
+      <li class="run"><p class="run__client m-text-6">Torrance (1974)</p><p class="run__job">Torrance, E. P. (1974). <i>Torrance tests of creative thinking</i>. Scholastic Testing Service.</p></li>
+      <li class="run"><p class="run__client m-text-6">UNAM (2025)</p><p class="run__job">Universidad Nacional Autónoma de México. (2025). <i>Recomendaciones para el uso educativo de la inteligencia artificial generativa</i>. <a class="run__url" href="https://iagen.unam.mx/recursos/Recomendaciones_IAGEN_UNAM_2025.pdf" target="_blank" rel="noopener">https://iagen.unam.mx/recursos/Recomendaciones_IAGEN_UNAM_2025.pdf</a></p></li>
+      <li class="run"><p class="run__client m-text-6">UNESCO (2024)</p><p class="run__job">UNESCO. (2024). <i>AI competency frameworks for students and teachers</i>. <a class="run__url" href="https://unesco.org.nz/knowledge-hub/unesco-ai-competency-framework-for-students-and-teachers" target="_blank" rel="noopener">https://unesco.org.nz/knowledge-hub/unesco-ai-competency-framework-for-students-and-teachers</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Yang et al. (2020)</p><p class="run__job">Yang, Q., Steinfeld, A., Rosé, C., &amp; Zimmerman, J. (2020). Re-examining whether, why, and how human-AI interaction is uniquely difficult to design. En <i>Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems</i> (pp. 1–13). ACM. <a class="run__url" href="https://doi.org/10.1145/3313831.3376301" target="_blank" rel="noopener">https://doi.org/10.1145/3313831.3376301</a></p></li>
+      <li class="run"><p class="run__client m-text-6">Zimmerman y Forlizzi (2014)</p><p class="run__job">Zimmerman, J., &amp; Forlizzi, J. (2014). Research through design in HCI. En J. S. Olson y W. A. Kellogg (Eds.), <i>Ways of knowing in HCI</i> (pp. 167–189). Springer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 11 · Participa: responsable, perfiles de usuario, formulario y cuatro tambores al pie (escena contact-landing) -->
+<section id="participa" class="contact" data-8b-section="participa" aria-labelledby="participa-title">
+  <div class="wrap grid contact__grid">
+    <div class="contact__copy">
+      <h2 id="participa-title" class="m-text-2" data-8b-motion="register">Cuatro maneras de entrar.</h2>
+      <ul class="contact__roles" data-8b-items=":scope > li">
+        <li><span class="m-text-6">Estudiante</span><span>Recorre las cuatro secciones y construye su perfil con evidencia.</span></li>
+        <li><span class="m-text-6">Docente</span><span>Asigna actividades, fija el nivel de IA permitido y revisa evidencias.</span></li>
+        <li><span class="m-text-6">Juez experto</span><span>Evalúa a ciego los productos finales con la técnica CAT.</span></li>
+        <li><span class="m-text-6">Investigador/a</span><span>Gestiona cohortes, consentimientos, instrumentos y datos anonimizados.</span></li>
+      </ul>
+      <dl class="contact__details" data-8b-items=":scope > div">
+        <div><dt class="m-text-4">Responsables</dt><dd>Dra. Vania Sarahi Ramírez Islas<br>Dr. Marco Vinicio Ferruzca Navarro</dd></div>
+        <div><dt class="m-text-4">Adscripción</dt><dd>Departamento de Investigación y Conocimiento para el Diseño, CyAD</dd></div>
+        <div><dt class="m-text-4">Sede</dt><dd>UAM Azcapotzalco<br>Ciudad de México</dd></div>
+        <div><dt class="m-text-4">Tus datos</dt><dd>Seudónimos, consentimiento por tipo de uso y servidor institucional.</dd></div>
+      </dl>
+    </div>
+    <form class="contact__form" action="#" aria-label="Quiero participar">
+      <p class="m-text-6">Quiero participar</p>
+      <div class="contact__field"><label class="m-text-4" for="contact-name">Nombre</label><input id="contact-name" class="m-field" name="name" autocomplete="name" required></div>
+      <div class="contact__field"><label class="m-text-4" for="contact-email">Correo</label><input id="contact-email" class="m-field" type="email" name="email" autocomplete="email" required></div>
+      <div class="contact__field"><label class="m-text-4" for="contact-role">Perfil</label>
+        <select id="contact-role" class="m-field" name="role">
+          <option>Estudiante</option><option>Docente</option><option>Juez experto</option><option>Investigador/a</option><option>Otra institución</option>
+        </select>
+      </div>
+      <div class="contact__field"><label class="m-text-4" for="contact-message">Cuéntanos</label><textarea id="contact-message" class="m-field" name="message" rows="4"></textarea></div>
+      <button class="m-btn contact__send" type="submit"><span class="m-btn__label">Enviar</span></button>
+      <p class="contact__status" role="status" data-sent hidden>Gracias. Este prototipo todavía no envía mensajes: tus datos no salieron de tu navegador.</p>
+    </form>
+    <div class="contact__lanes lanes" aria-hidden="true">
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+      <div class="lane lane--down"><div class="lane__print"><div class="m-trail"></div></div><div class="drum"><div class="drum__disc m-disc"></div></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="footer" class="footer" data-8b-section="footer">
+  <div class="wrap">
+    <p class="footer__word m-text-3" style="--len:6" data-8b-motion="register">trazo</p>
+    <div class="footer__cols">
+      <nav class="footer__nav" aria-label="Pie">
+        <ul data-8b-items=":scope > li">
+          <li><a class="m-link" href="#competencias">1 · Competencias</a></li>
+          <li><a class="m-link" href="#herramientas">2 · Herramientas</a></li>
+          <li><a class="m-link" href="#bitacora">3 · Bitácora</a></li>
+          <li><a class="m-link" href="#toolkit">4 · Toolkit</a></li>
+        </ul>
+      </nav>
+      <p>Incremento de las capacidades de los estudiantes de la División CyAD mediante un perfil curricular con orientación en Inteligencia Artificial.</p>
+      <p>División de Ciencias y Artes para el Diseño<br>Universidad Autónoma Metropolitana, Azcapotzalco</p>
+    </div>
+    <div class="footer__base">
+      <p class="m-text-4">© 2026 UAM Azcapotzalco · Prototipo v0.1</p>
+      <a class="m-link" href="#inicio">Volver arriba</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/motion.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
